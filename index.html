@@ -191,16 +191,17 @@ const DEMO_COURSES = [
 ];
 
 const DEMO_LESSONS = [
-  { lesson_id:"SCR-01", course_id:"CRS-01", urutan:1, judul_bab:"Sequence & Koordinat (x, y)", file_html:"modules/SCR-01.html", prereq_lesson_id:"" },
-  { lesson_id:"SCR-02", course_id:"CRS-01", urutan:2, judul_bab:"Loop, Nested Loop & Pola Geometri", file_html:"modules/SCR-02.html", prereq_lesson_id:"SCR-01" },
-  { lesson_id:"SCR-03", course_id:"CRS-01", urutan:3, judul_bab:"If/Else & Logika Boolean", file_html:"modules/SCR-03.html", prereq_lesson_id:"SCR-02" },
-  { lesson_id:"SCR-04", course_id:"CRS-01", urutan:4, judul_bab:"Variabel, Timer & Kalkulasi Dinamis", file_html:"modules/SCR-04.html", prereq_lesson_id:"SCR-03" },
-  { lesson_id:"SCR-05", course_id:"CRS-01", urutan:5, judul_bab:"Event, Broadcast & Multi-Objek", file_html:"modules/SCR-05.html", prereq_lesson_id:"SCR-04" },
-  { lesson_id:"SCR-06", course_id:"CRS-01", urutan:6, judul_bab:"My Blocks (Fungsi & Parameter)", file_html:"modules/SCR-06.html", prereq_lesson_id:"SCR-05" },
-  { lesson_id:"SCR-07", course_id:"CRS-01", urutan:7, judul_bab:"Lists, Cloning & Backtracking", file_html:"modules/SCR-07.html", prereq_lesson_id:"SCR-06" },
-  { lesson_id:"SCR-08", course_id:"CRS-01", urutan:8, judul_bab:"Line Follower Proporsional (Pra-PID)", file_html:"modules/SCR-08.html", prereq_lesson_id:"SCR-07" }
+  { lesson_id:"SCR-01", course_id:"CRS-01", urutan:1, judul_bab:"Sequence & Koordinat (x, y)", file_html:"module/SCR-01.html", prereq_lesson_id:"" },
+  { lesson_id:"SCR-02", course_id:"CRS-01", urutan:2, judul_bab:"Loop, Nested Loop & Pola Geometri", file_html:"module/SCR-02.html", prereq_lesson_id:"SCR-01" },
+  { lesson_id:"SCR-03", course_id:"CRS-01", urutan:3, judul_bab:"If/Else & Logika Boolean", file_html:"module/SCR-03.html", prereq_lesson_id:"SCR-02" },
+  { lesson_id:"SCR-04", course_id:"CRS-01", urutan:4, judul_bab:"Variabel, Timer & Kalkulasi Dinamis", file_html:"module/SCR-04.html", prereq_lesson_id:"SCR-03" },
+  { lesson_id:"SCR-05", course_id:"CRS-01", urutan:5, judul_bab:"Event, Broadcast & Multi-Objek", file_html:"module/SCR-05.html", prereq_lesson_id:"SCR-04" },
+  { lesson_id:"SCR-06", course_id:"CRS-01", urutan:6, judul_bab:"My Blocks (Fungsi & Parameter)", file_html:"module/SCR-06.html", prereq_lesson_id:"SCR-05" },
+  { lesson_id:"SCR-07", course_id:"CRS-01", urutan:7, judul_bab:"Lists, Cloning & Backtracking", file_html:"module/SCR-07.html", prereq_lesson_id:"SCR-06" },
+  { lesson_id:"SCR-08", course_id:"CRS-01", urutan:8, judul_bab:"Line Follower Proporsional (Pra-PID)", file_html:"module/SCR-08.html", prereq_lesson_id:"SCR-07" }
 ];
 
+const DEMO_QUIZ_SCR02 = [{"quiz_id": "SCR02-Q01", "nomor": 1, "tipe": "PG", "pertanyaan": "Apa fungsi utama blok 'repeat (4)' pada Scratch?", "opsi": {"A": "Menjalankan perintah 4 kali berulang", "B": "Menunggu 4 detik", "C": "Menghapus 4 sprite", "D": "Mengubah koordinat X menjadi 4"}, "kunci": "A", "bobot": 10, "pembahasan": "Blok repeat mengulang seluruh blok di dalamnya sebanyak angka yang ditentukan."}, {"quiz_id": "SCR02-Q02", "nomor": 2, "tipe": "PG", "pertanyaan": "Untuk menggambar segitiga sama sisi tertutup dengan loop tunggal, berapa sudut belok luarnya?", "opsi": {"A": "60°", "B": "90°", "C": "120°", "D": "180°"}, "kunci": "C", "bobot": 10, "pembahasan": "Sudut luar poligon beraturan = 360° ÷ N = 360° ÷ 3 = 120°."}, {"quiz_id": "SCR02-Q03", "nomor": 3, "tipe": "PG", "pertanyaan": "Jika terdapat nested loop 'repeat 6' di luar dan 'repeat 4' di dalam, berapa total kali perintah di loop dalam dijalankan?", "opsi": {"A": "10 kali", "B": "24 kali", "C": "36 kali", "D": "4 kali"}, "kunci": "B", "bobot": 10, "pembahasan": "Total eksekusi nested loop adalah 6 × 4 = 24 kali."}, {"quiz_id": "SCR02-Q04", "nomor": 4, "tipe": "PG_KOMPLEKS", "pertanyaan": "Pilih SEMUA pasangan jumlah sisi dan sudut luar yang membentuk poligon tertutup 360°!", "opsi": {"A": "4 sisi dengan sudut 90°", "B": "5 sisi dengan sudut 72°", "C": "6 sisi dengan sudut 45°", "D": "6 sisi dengan sudut 60°"}, "kunci": ["A", "B", "D"], "bobot": 10, "pembahasan": "4×90°=360°, 5×72°=360°, 6×60°=360°."}, {"quiz_id": "SCR02-Q05", "nomor": 5, "tipe": "PG_KOMPLEKS", "pertanyaan": "Pilih SEMUA manfaat menggunakan loop dibanding menulis blok yang sama berkali-kali!", "opsi": {"A": "Kode lebih ringkas dan rapi", "B": "Lebih mudah diubah jumlah pengulangannya", "C": "Menghilangkan kebutuhan listrik robot", "D": "Mengurangi risiko kesalahan ketik atau lupa blok"}, "kunci": ["A", "B", "D"], "bobot": 10, "pembahasan": "Loop meningkatkan efisiensi, keterbacaan, dan kemudahan pemeliharaan kode."}, {"quiz_id": "SCR02-Q06", "nomor": 6, "tipe": "BS", "pertanyaan": "Benar atau Salah: Sudut luar untuk menggambar segi-8 (oktagon) beraturan adalah 45°.", "opsi": {"TRUE": "Benar", "FALSE": "Salah"}, "kunci": "TRUE", "bobot": 10, "pembahasan": "360° ÷ 8 = 45°."}, {"quiz_id": "SCR02-Q07", "nomor": 7, "tipe": "BS", "pertanyaan": "Benar atau Salah: Blok 'forever' akan berhenti otomatis setelah 10 kali putaran.", "opsi": {"TRUE": "Benar", "FALSE": "Salah"}, "kunci": "FALSE", "bobot": 10, "pembahasan": "forever terus berjalan tanpa henti sampai program dihentikan atau diputus."}, {"quiz_id": "SCR02-Q08", "nomor": 8, "tipe": "BS", "pertanyaan": "Benar atau Salah: Nested loop artinya meletakkan satu blok perulangan di dalam blok perulangan lainnya.", "opsi": {"TRUE": "Benar", "FALSE": "Salah"}, "kunci": "TRUE", "bobot": 10, "pembahasan": "Itulah definisi perulangan bersarang (nested loop)."}, {"quiz_id": "SCR02-Q09", "nomor": 9, "tipe": "MENJODOHKAN", "pertanyaan": "Jodohkan jenis poligon berikut dengan sudut belok luarnya!", "opsi": {"left": ["Persegi (4 sisi)", "Segi-5 (Pentagon)", "Segi-6 (Heksagon)"], "right": {"1": "60°", "2": "90°", "3": "72°"}}, "kunci": {"Persegi (4 sisi)": "2", "Segi-5 (Pentagon)": "3", "Segi-6 (Heksagon)": "1"}, "bobot": 10, "pembahasan": "360÷4=90°, 360÷5=72°, 360÷6=60°."}, {"quiz_id": "SCR02-Q10", "nomor": 10, "tipe": "MENJODOHKAN", "pertanyaan": "Jodohkan struktur loop berikut dengan jumlah total langkahnya!", "opsi": {"left": ["repeat 3 [repeat 4]", "repeat 5 [repeat 5]", "repeat 6 [repeat 3]"], "right": {"1": "18 kali", "2": "12 kali", "3": "25 kali"}}, "kunci": {"repeat 3 [repeat 4]": "2", "repeat 5 [repeat 5]": "3", "repeat 6 [repeat 3]": "1"}, "bobot": 10, "pembahasan": "3×4=12, 5×5=25, 6×3=18."}];
 const DEMO_QUIZ_SCR01 = [
   { quiz_id:"SCR01-Q01", nomor:1, tipe:"PG", pertanyaan:"Di Scratch, titik pusat panggung (Stage) berada pada koordinat mana?", opsi:{A:"(100, 100)",B:"(0, 0)",C:"(-240, 180)",D:"(240, -180)"}, kunci:"B", bobot:10, pembahasan:"Titik pusat panggung Scratch adalah (0, 0)." },
   { quiz_id:"SCR01-Q02", nomor:2, tipe:"PG", pertanyaan:"Apa yang terjadi jika robot mengeksekusi blok go to x: -100 y: 50?", opsi:{A:"Bergeser 100 langkah ke kiri",B:"Langsung pindah ke koordinat absolut (-100, 50)",C:"Berputar 100 derajat",D:"Berjalan ke tepi kanan"}, kunci:"B", bobot:10, pembahasan:"go to bersifat absolut." },
@@ -403,11 +404,28 @@ window.addEventListener("message", async (ev) => {
   }
 });
 
-// ===== 4-Type Quiz Engine =====
-function renderQuiz() {
-  document.getElementById("quiz-title-id").textContent = currentLesson.lesson_id;
-  const qs = DEMO_QUIZ_SCR01;
-  document.getElementById("quiz-container").innerHTML = qs.map(q => {
+// ===== 4-Type Quiz Engine (Live Google Sheets + Fallback Lokal) =====
+let activeQuizQuestions = [];
+
+async function renderQuiz() {
+  const lid = currentLesson.lesson_id;
+  document.getElementById("quiz-title-id").textContent = lid;
+  document.getElementById("quiz-result").innerHTML = "";
+  const box = document.getElementById("quiz-container");
+
+  let qs = (lid === "SCR-02") ? DEMO_QUIZ_SCR02 : DEMO_QUIZ_SCR01;
+  if (GAS_URL && GAS_URL.trim() !== "") {
+    box.innerHTML = '<div style="padding:12px;color:#94a3b8;font-size:0.86rem;">Memuat soal ' + lid + ' dari Google Sheets...</div>';
+    try {
+      const r = await fetch(GAS_URL + (GAS_URL.includes("?") ? "&" : "?") + "action=getQuiz&lesson_id=" + encodeURIComponent(lid));
+      const data = await r.json();
+      if (data && data.ok && Array.isArray(data.questions) && data.questions.length > 0) {
+        qs = data.questions;
+      }
+    } catch (e) {}
+  }
+  activeQuizQuestions = qs;
+  box.innerHTML = qs.map(q => {
     let body = "";
     if (q.tipe === "PG" || q.tipe === "BS") {
       body = Object.entries(q.opsi).map(([k, v]) =>
@@ -428,44 +446,62 @@ function renderQuiz() {
 }
 
 async function submitQuiz() {
-  const qs = DEMO_QUIZ_SCR01;
-  let earned = 0, total = 0;
+  const qs = activeQuizQuestions.length ? activeQuizQuestions : ((currentLesson && currentLesson.lesson_id === "SCR-02") ? DEMO_QUIZ_SCR02 : DEMO_QUIZ_SCR01);
   const answersMap = {};
   qs.forEach(q => {
-    total += q.bobot;
-    let ok = false;
     if (q.tipe === "PG" || q.tipe === "BS") {
       const el = document.querySelector(`input[name="${q.quiz_id}"]:checked`);
       answersMap[q.quiz_id] = el ? el.value : "";
-      ok = el && el.value === q.kunci;
     } else if (q.tipe === "PG_KOMPLEKS") {
-      const vals = Array.from(document.querySelectorAll(`input[name="${q.quiz_id}"]:checked`)).map(x => x.value).sort();
-      answersMap[q.quiz_id] = vals;
-      const key = [...q.kunci].sort();
-      ok = vals.length === key.length && vals.every((v, i) => v === key[i]);
+      answersMap[q.quiz_id] = Array.from(document.querySelectorAll(`input[name="${q.quiz_id}"]:checked`)).map(x => x.value).sort();
     } else if (q.tipe === "MENJODOHKAN") {
-      const sels = Array.from(document.querySelectorAll(`select[data-qid="${q.quiz_id}"]`));
       const m = {};
-      sels.forEach(s => { m[s.dataset.left] = s.value; });
+      document.querySelectorAll(`select[data-qid="${q.quiz_id}"]`).forEach(s => { m[s.dataset.left] = s.value; });
       answersMap[q.quiz_id] = m;
-      ok = sels.length > 0 && sels.every(s => s.value === q.kunci[s.dataset.left]);
     }
-    if (ok) earned += q.bobot;
   });
-  const score = Math.round((earned / total) * 100);
+
+  let score = 0, passed = false;
+  let gradedByServer = false;
+
+  if (GAS_URL && GAS_URL.trim() !== "" && currentUser) {
+    try {
+      const srv = await apiPost({ action: "submitQuiz", user_id: currentUser.user_id, lesson_id: currentLesson.lesson_id, answers: answersMap });
+      if (srv && srv.ok) {
+        score = Number(srv.score || 0);
+        passed = Boolean(srv.passed);
+        gradedByServer = true;
+      }
+    } catch (e) {}
+  }
+
+  if (!gradedByServer) {
+    let earned = 0, total = 0;
+    const localQs = (currentLesson && currentLesson.lesson_id === "SCR-02") ? DEMO_QUIZ_SCR02 : DEMO_QUIZ_SCR01;
+    localQs.forEach(q => {
+      total += q.bobot;
+      const ans = answersMap[q.quiz_id];
+      let ok = false;
+      if (q.tipe === "PG" || q.tipe === "BS") ok = ans === q.kunci;
+      else if (q.tipe === "PG_KOMPLEKS") {
+        const a = (ans || []).slice().sort(), b = q.kunci.slice().sort();
+        ok = a.length === b.length && a.every((v, i) => v === b[i]);
+      } else if (q.tipe === "MENJODOHKAN") {
+        ok = ans && Object.keys(q.kunci).every(k => ans[k] === q.kunci[k]);
+      }
+      if (ok) earned += q.bobot;
+    });
+    score = total > 0 ? Math.round((earned / total) * 100) : 0;
+    passed = score >= 80;
+  }
+
   const p = getProg(currentLesson.lesson_id);
   p.quiz_attempts += 1;
   if (score > p.quiz_best_score) p.quiz_best_score = score;
-  const passed = score >= 80;
   if (passed) { p.quiz_passed = true; p.module_completed = true; }
   saveProg();
   renderSidebar();
   updatePlayerTabs();
-  if (GAS_URL && currentUser) {
-    try {
-      await apiPost({ action: "submitQuiz", user_id: currentUser.user_id, lesson_id: currentLesson.lesson_id, answers: answersMap });
-    } catch (e) {}
-  }
   document.getElementById("quiz-result").innerHTML = passed
     ? `<div class="msg msg-ok">🎉 <strong>LULUS!</strong> Nilai kamu: <strong>${score}</strong> (KKTP 80). Hebat! Piagam Otomatis &amp; modul berikutnya sudah terbuka.</div>`
     : `<div class="msg msg-err">
