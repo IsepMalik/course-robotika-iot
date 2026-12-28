@@ -163,8 +163,8 @@
   <section id="view-catalog" style="display:none;">
     <div class="catalog-header">
       <div>
-        <h2 style="font-size:1.12rem;">Katalog Kursus (8 Kursus &bull; 92 Modul SMP-SMA)</h2>
-        <p style="font-size:0.78rem;color:var(--muted);margin-top:2px;">32 modul dasar terbuka langsung &bull; 60 modul lanjutan terbuka otomatis setelah katalog dasar prasyarat selesai 100%.</p>
+        <h2 style="font-size:1.12rem;">Katalog Kursus (9 Kursus &bull; 108 Modul SMP-SMA)</h2>
+        <p style="font-size:0.78rem;color:var(--muted);margin-top:2px;">48 modul dasar terbuka langsung &bull; 60 modul lanjutan terbuka otomatis setelah katalog dasar prasyarat selesai 100%.</p>
       </div>
       <div id="catalog-summary-pill" style="font-size:0.76rem;color:#bae6fd;background:#0c4a6e;border:1px solid #0284c7;padding:5px 11px;border-radius:99px;font-weight:700;"></div>
     </div>
@@ -174,7 +174,7 @@
     </div>
     <div class="catalog-section-title">
       <span>Katalog Dasar</span>
-      <span class="pill-count">4 Kursus &bull; 32 Modul</span>
+      <span class="pill-count">5 Kursus &bull; 48 Modul</span>
     </div>
     <div class="grid-courses" id="courses-grid-basic"></div>
     <div class="catalog-section-title">
@@ -251,7 +251,8 @@ const DEMO_COURSES = [
   {"course_id": "CRS-05", "kategori": "Scratch Lanjutan", "level": "SMP-SMA (Lanjutan)", "tier": "lanjutan", "prereq_course_id": "CRS-01", "total_modules": 12, "judul": "Scratch Lanjutan: Simulasi Fisika, FSM & Pra-AI", "deskripsi": "12 modul lanjutan mulai dari Fisika & Hitbox (SCR-L01) hingga Pathfinding BFS & Arena Robot Otonom Visual (SCR-L12)."},
   {"course_id": "CRS-06", "kategori": "C Lanjutan", "level": "SMP-SMA (Lanjutan)", "tier": "lanjutan", "prereq_course_id": "CRS-02", "total_modules": 16, "judul": "C Lanjutan: Bare-Metal, Protokol Biner & Firmware Modular", "deskripsi": "16 modul lanjutan mulai dari Multi-File Build & Function Pointer (C-L01) hingga Bare-Metal Timer, I2C/SPI & Watchdog (C-L16)."},
   {"course_id": "CRS-07", "kategori": "C++ Lanjutan", "level": "SMP-SMA (Lanjutan)", "tier": "lanjutan", "prereq_course_id": "CRS-03", "total_modules": 16, "judul": "C++ Lanjutan: HAL, Odometri, Cascade PID & FreeRTOS", "deskripsi": "16 modul lanjutan mulai dari Polymorphism Hardware & HAL (CPP-L01) hingga FreeRTOS & Sistem Robotika Terintegrasi (CPP-L16)."},
-  {"course_id": "CRS-08", "kategori": "Python Lanjutan", "level": "SMP-SMA (Lanjutan)", "tier": "lanjutan", "prereq_course_id": "CRS-04", "total_modules": 16, "judul": "Python Lanjutan: Arsitektur IoT, WebSocket, Keamanan & Edge", "deskripsi": "16 modul lanjutan mulai dari Modularisasi & uasyncio Lanjutan (PY-L01) hingga OTA, LoRa/BLE & Smart Campus IoT (PY-L16)."}
+  {"course_id": "CRS-08", "kategori": "Python Lanjutan", "level": "SMP-SMA (Lanjutan)", "tier": "lanjutan", "prereq_course_id": "CRS-04", "total_modules": 16, "judul": "Python Lanjutan: Arsitektur IoT, WebSocket, Keamanan & Edge", "deskripsi": "16 modul lanjutan mulai dari Modularisasi & uasyncio Lanjutan (PY-L01) hingga OTA, LoRa/BLE & Smart Campus IoT (PY-L16)."},
+  {"course_id": "CRS-09", "kategori": "Scratch Lanjutan", "level": "SMP-SMA (Lanjutan)", "tier": "Lanjutan", "prereq_course_id": "", "total_modules": 16, "judul": "Scratch Praktik: Robotika Visual & Logika Blok (16 Pertemuan)", "deskripsi": "Program 16 pertemuan praktik Scratch berbasis simulasi robotika: urutan blok dasar, koordinat, loop, sensor & percabangan, operator logika, variabel, broadcast, My Blocks, line follower, lists, debugging, state machine, hingga proyek misi robot pengantar otonom."}
 ];
 
 const DEMO_LESSONS = [
@@ -346,7 +347,24 @@ const DEMO_LESSONS = [
   {"lesson_id": "PY-L13", "course_id": "CRS-08", "urutan": 13, "judul_bab": "Komunikasi LoRa / ESP-NOW Peer-to-Peer", "file_html": "modules/PY-L13.html", "prereq_lesson_id": "PY-L12"},
   {"lesson_id": "PY-L14", "course_id": "CRS-08", "urutan": 14, "judul_bab": "MicroPython + BLE (Bluetooth Low Energy) Sensor Node", "file_html": "modules/PY-L14.html", "prereq_lesson_id": "PY-L13"},
   {"lesson_id": "PY-L15", "course_id": "CRS-08", "urutan": 15, "judul_bab": "Integrasi Computer Vision Dasar / TinyML Gateway", "file_html": "modules/PY-L15.html", "prereq_lesson_id": "PY-L14"},
-  {"lesson_id": "PY-L16", "course_id": "CRS-08", "urutan": 16, "judul_bab": "Proyek Capstone: Ekosistem Smart Campus IoT", "file_html": "modules/PY-L16.html", "prereq_lesson_id": "PY-L15"}
+  {"lesson_id": "PY-L16", "course_id": "CRS-08", "urutan": 16, "judul_bab": "Proyek Capstone: Ekosistem Smart Campus IoT", "file_html": "modules/PY-L16.html", "prereq_lesson_id": "PY-L15"},
+  {"lesson_id": "PY-L16", "course_id": "CRS-08", "urutan": 16, "judul_bab": "Proyek Capstone: Ekosistem Smart Campus IoT", "file_html": "modules/PY-L16.html", "prereq_lesson_id": "PY-L15"},
+  {"lesson_id": "SCR-P01", "course_id": "CRS-09", "urutan": 1, "judul_bab": "Robot Berjalan ke Target", "file_html": "modules/SCR-P01.html", "prereq_lesson_id": ""},
+  {"lesson_id": "SCR-P02", "course_id": "CRS-09", "urutan": 2, "judul_bab": "Koordinat Grid & Arah Kompas (X, Y, Heading)", "file_html": "modules/SCR-P02.html", "prereq_lesson_id": "SCR-P01"},
+  {"lesson_id": "SCR-P03", "course_id": "CRS-09", "urutan": 3, "judul_bab": "Perulangan (Repeat) & Hemat Blok Kode", "file_html": "modules/SCR-P03.html", "prereq_lesson_id": "SCR-P02"},
+  {"lesson_id": "SCR-P04", "course_id": "CRS-09", "urutan": 4, "judul_bab": "Nested Loop & Pola Lintasan Geometri", "file_html": "modules/SCR-P04.html", "prereq_lesson_id": "SCR-P03"},
+  {"lesson_id": "SCR-P05", "course_id": "CRS-09", "urutan": 5, "judul_bab": "Sensor Jarak & Deteksi Dinding", "file_html": "modules/SCR-P05.html", "prereq_lesson_id": "SCR-P04"},
+  {"lesson_id": "SCR-P06", "course_id": "CRS-09", "urutan": 6, "judul_bab": "Percabangan Jika-Maka (If / If-Else)", "file_html": "modules/SCR-P06.html", "prereq_lesson_id": "SCR-P05"},
+  {"lesson_id": "SCR-P07", "course_id": "CRS-09", "urutan": 7, "judul_bab": "Operator Logika (DAN, ATAU, BUKAN) untuk Navigasi", "file_html": "modules/SCR-P07.html", "prereq_lesson_id": "SCR-P06"},
+  {"lesson_id": "SCR-P08", "course_id": "CRS-09", "urutan": 8, "judul_bab": "Perulangan Bersyarat (Repeat Until Target)", "file_html": "modules/SCR-P08.html", "prereq_lesson_id": "SCR-P07"},
+  {"lesson_id": "SCR-P09", "course_id": "CRS-09", "urutan": 9, "judul_bab": "Variabel: Hitung Langkah, Waktu & Skor", "file_html": "modules/SCR-P09.html", "prereq_lesson_id": "SCR-P08"},
+  {"lesson_id": "SCR-P10", "course_id": "CRS-09", "urutan": 10, "judul_bab": "Event & Pesan Broadcast Antar-Sprite", "file_html": "modules/SCR-P10.html", "prereq_lesson_id": "SCR-P09"},
+  {"lesson_id": "SCR-P11", "course_id": "CRS-09", "urutan": 11, "judul_bab": "My Blocks (Fungsi Modular & Parameter)", "file_html": "modules/SCR-P11.html", "prereq_lesson_id": "SCR-P10"},
+  {"lesson_id": "SCR-P12", "course_id": "CRS-09", "urutan": 12, "judul_bab": "Kontrol Kecepatan & Simulasi Line Follower", "file_html": "modules/SCR-P12.html", "prereq_lesson_id": "SCR-P11"},
+  {"lesson_id": "SCR-P13", "course_id": "CRS-09", "urutan": 13, "judul_bab": "Lists: Rekam Rute & Replay Otomatis", "file_html": "modules/SCR-P13.html", "prereq_lesson_id": "SCR-P12"},
+  {"lesson_id": "SCR-P14", "course_id": "CRS-09", "urutan": 14, "judul_bab": "Debugging Visual & Uji Skenario Rintangan", "file_html": "modules/SCR-P14.html", "prereq_lesson_id": "SCR-P13"},
+  {"lesson_id": "SCR-P15", "course_id": "CRS-09", "urutan": 15, "judul_bab": "State Robot: Patroli, Hindari & Parkir", "file_html": "modules/SCR-P15.html", "prereq_lesson_id": "SCR-P14"},
+  {"lesson_id": "SCR-P16", "course_id": "CRS-09", "urutan": 16, "judul_bab": "Proyek Akhir: Misi Robot Pengantar Otonom", "file_html": "modules/SCR-P16.html", "prereq_lesson_id": "SCR-P15"}
 ];
 
 const DEMO_QUIZ_SCR02 = [{"quiz_id": "SCR02-Q01", "nomor": 1, "tipe": "PG", "pertanyaan": "Apa fungsi utama blok 'repeat (4)' pada Scratch?", "opsi": {"A": "Menjalankan perintah 4 kali berulang", "B": "Menunggu 4 detik", "C": "Menghapus 4 sprite", "D": "Mengubah koordinat X menjadi 4"}, "kunci": "A", "bobot": 10, "pembahasan": "Blok repeat mengulang seluruh blok di dalamnya sebanyak angka yang ditentukan."}, {"quiz_id": "SCR02-Q02", "nomor": 2, "tipe": "PG", "pertanyaan": "Untuk menggambar segitiga sama sisi tertutup dengan loop tunggal, berapa sudut belok luarnya?", "opsi": {"A": "60°", "B": "90°", "C": "120°", "D": "180°"}, "kunci": "C", "bobot": 10, "pembahasan": "Sudut luar poligon beraturan = 360° ÷ N = 360° ÷ 3 = 120°."}, {"quiz_id": "SCR02-Q03", "nomor": 3, "tipe": "PG", "pertanyaan": "Jika terdapat nested loop 'repeat 6' di luar dan 'repeat 4' di dalam, berapa total kali perintah di loop dalam dijalankan?", "opsi": {"A": "10 kali", "B": "24 kali", "C": "36 kali", "D": "4 kali"}, "kunci": "B", "bobot": 10, "pembahasan": "Total eksekusi nested loop adalah 6 × 4 = 24 kali."}, {"quiz_id": "SCR02-Q04", "nomor": 4, "tipe": "PG_KOMPLEKS", "pertanyaan": "Pilih SEMUA pasangan jumlah sisi dan sudut luar yang membentuk poligon tertutup 360°!", "opsi": {"A": "4 sisi dengan sudut 90°", "B": "5 sisi dengan sudut 72°", "C": "6 sisi dengan sudut 45°", "D": "6 sisi dengan sudut 60°"}, "kunci": ["A", "B", "D"], "bobot": 10, "pembahasan": "4×90°=360°, 5×72°=360°, 6×60°=360°."}, {"quiz_id": "SCR02-Q05", "nomor": 5, "tipe": "PG_KOMPLEKS", "pertanyaan": "Pilih SEMUA manfaat menggunakan loop dibanding menulis blok yang sama berkali-kali!", "opsi": {"A": "Kode lebih ringkas dan rapi", "B": "Lebih mudah diubah jumlah pengulangannya", "C": "Menghilangkan kebutuhan listrik robot", "D": "Mengurangi risiko kesalahan ketik atau lupa blok"}, "kunci": ["A", "B", "D"], "bobot": 10, "pembahasan": "Loop meningkatkan efisiensi, keterbacaan, dan kemudahan pemeliharaan kode."}, {"quiz_id": "SCR02-Q06", "nomor": 6, "tipe": "BS", "pertanyaan": "Benar atau Salah: Sudut luar untuk menggambar segi-8 (oktagon) beraturan adalah 45°.", "opsi": {"TRUE": "Benar", "FALSE": "Salah"}, "kunci": "TRUE", "bobot": 10, "pembahasan": "360° ÷ 8 = 45°."}, {"quiz_id": "SCR02-Q07", "nomor": 7, "tipe": "BS", "pertanyaan": "Benar atau Salah: Blok 'forever' akan berhenti otomatis setelah 10 kali putaran.", "opsi": {"TRUE": "Benar", "FALSE": "Salah"}, "kunci": "FALSE", "bobot": 10, "pembahasan": "forever terus berjalan tanpa henti sampai program dihentikan atau diputus."}, {"quiz_id": "SCR02-Q08", "nomor": 8, "tipe": "BS", "pertanyaan": "Benar atau Salah: Nested loop artinya meletakkan satu blok perulangan di dalam blok perulangan lainnya.", "opsi": {"TRUE": "Benar", "FALSE": "Salah"}, "kunci": "TRUE", "bobot": 10, "pembahasan": "Itulah definisi perulangan bersarang (nested loop)."}, {"quiz_id": "SCR02-Q09", "nomor": 9, "tipe": "MENJODOHKAN", "pertanyaan": "Jodohkan jenis poligon berikut dengan sudut belok luarnya!", "opsi": {"left": ["Persegi (4 sisi)", "Segi-5 (Pentagon)", "Segi-6 (Heksagon)"], "right": {"1": "60°", "2": "90°", "3": "72°"}}, "kunci": {"Persegi (4 sisi)": "2", "Segi-5 (Pentagon)": "3", "Segi-6 (Heksagon)": "1"}, "bobot": 10, "pembahasan": "360÷4=90°, 360÷5=72°, 360÷6=60°."}, {"quiz_id": "SCR02-Q10", "nomor": 10, "tipe": "MENJODOHKAN", "pertanyaan": "Jodohkan struktur loop berikut dengan jumlah total langkahnya!", "opsi": {"left": ["repeat 3 [repeat 4]", "repeat 5 [repeat 5]", "repeat 6 [repeat 3]"], "right": {"1": "18 kali", "2": "12 kali", "3": "25 kali"}}, "kunci": {"repeat 3 [repeat 4]": "2", "repeat 5 [repeat 5]": "3", "repeat 6 [repeat 3]": "1"}, "bobot": 10, "pembahasan": "3×4=12, 5×5=25, 6×3=18."}];
@@ -509,7 +527,7 @@ function isCourseUnlocked(course) {
 }
 
 function getTagClass(courseId) {
-  if (courseId === "CRS-01" || courseId === "CRS-05") return "tag-scratch";
+  if (courseId === "CRS-01" || courseId === "CRS-05" || courseId === "CRS-09") return "tag-scratch";
   if (courseId === "CRS-02" || courseId === "CRS-06") return "tag-c";
   if (courseId === "CRS-03" || courseId === "CRS-07") return "tag-cpp";
   if (courseId === "CRS-04" || courseId === "CRS-08") return "tag-py";
